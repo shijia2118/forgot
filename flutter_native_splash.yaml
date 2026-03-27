@@ -1,0 +1,20 @@
+flutter_native_splash:
+  # Android 配置
+  image: assets/images/icon_splash.png  # Android 12 以下整屏图片
+  color: "#2196F3"  # 背景颜色，防止闪屏
+  android_gravity: fill  # Android 12 以下按宽度适配，上下对称裁剪
+
+  android_12:
+    image: assets/icon/android12.png
+    icon_background_color: "#2196F3"
+    color: "#2196F3"
+  
+
+  # iOS 配置
+  ios: true
+  background_image: assets/images/icon_splash.png  # iOS 整屏背景图片
+  ios_content_mode: scaleAspectFill  # 宽度等于屏幕宽度，上下对称裁剪或留空
+
+  # Web 平台关闭启动页
+  web: false
+  

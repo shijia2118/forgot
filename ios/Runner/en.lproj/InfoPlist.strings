@@ -1,0 +1,2 @@
+CFBundleDisplayName = "CheckOff";
+NSUserNotificationsUsageDescription = "Used to send you daily reminders before you leave home.";

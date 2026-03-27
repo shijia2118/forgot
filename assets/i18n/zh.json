@@ -1,0 +1,62 @@
+{
+  "home.title": "今天你忘了么？",
+  "home.menu": "首页",
+  "home.complete-check": "完成本次出门检查",
+  "home.clear-selection": "清空本次勾选",
+  "home.check-complete": "所有检查已完成，可在「我的 → 出门检查记录」查看",
+
+  "profile.edit-nickname": "编辑昵称",
+  "profile.please-input-nickname": "请输入昵称",
+  "profile.nickname": "昵称",
+  "profile.menu": "我的",
+  "profile.outing-history": "出门检查记录",
+  "profile.history": "历史记录",
+  "profile.no-records": "暂无记录",
+  "profile.no": "序号",
+  "profile.record-time": "记录时间",
+  "profile.delete": "删除",
+  "profile.select-month": "选择月份",
+  "profile.current-month": "当前月份",
+  "profile.notification-settings": "通知设置",
+  "profile.daily-reminder": "每日提醒",
+  "profile.enable-daily-reminder": "是否开启每日提醒",
+  "profile.not-set": "未设置",
+
+  "profile.outing-check-summary": "出门检查统计",
+  "profile.streak-days": "连续完成天数",
+  "profile.inspections": "累计检查次数",
+  "profile.this-month": "本月已完成次数",
+
+  "items.id-card": "身份证",
+  "items.keys": "钥匙",
+  "items.wallet": "钱包",
+  "items.tap-water": "水龙头",
+  "items.gas": "燃气",
+  "items.power": "电源",
+  "items.carried": "已携带",
+  "items.not-carried": "未携带",
+  "items.value-closed": "已关阀",
+  "items.value-open": "未关阀",
+  "items.power-off": "已断电",
+  "items.power-on": "未断电",
+
+  "button.save": "保存",
+  "button.set": "设置",
+
+  "form.required": "必须项",
+
+  "app.terms-of-use": "用户协议",
+  "app.privacy-policy": "隐私政策",
+  "app.legal": "法律条款",
+  "app.title": "忘了么",
+
+  "dialog.delete-record": "删除记录",
+  "dialog.delete-confirmation": "确定要删除该条记录吗？",
+  "dialog.yes-delete": "是的，删除",
+  "dialog.cancel": "取消",
+
+  "loading.loading": "加载中...",
+
+  "notification.title": "出门前的小提醒",
+  "notification.body": "别忘了检查水电燃气，\n也别忘了带钥匙、钱包和身份证。\n准备好了就出发吧！"
+}

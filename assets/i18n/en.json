@@ -1,0 +1,61 @@
+{
+  "home.title": "Forget Anything Today?",
+  "home.menu": "Home",
+  "home.complete-check": "Complete This Outing Check",
+  "home.clear-selection": "Clear Selection",
+  "home.check-complete": "All checks are completed. You can view them in \"Me → Outing History\"",
+
+  "profile.edit-nickname": "Edit Nickname",
+  "profile.please-input-nickname": "Please enter a nickname",
+  "profile.nickname": "Nickname",
+  "profile.menu": "Mine",
+  "profile.outing-history": "Outing History",
+  "profile.history": "History",
+  "profile.no-records": "No records",
+  "profile.no": "No.",
+  "profile.record-time": "Record Time",
+  "profile.delete": "Delete",
+  "profile.select-month": "Select Month",
+  "profile.current-month": "Current Month",
+  "profile.notification-settings": "Notification Settings",
+  "profile.daily-reminder": "Daily Reminder",
+  "profile.enable-daily-reminder": "Enable Daily Reminder",
+  "profile.not-set": "Not Set",
+  "profile.outing-check-summary": "Outing Check Summary",
+  "profile.streak-days": "Streak Days",
+  "profile.inspections": "Inspections",
+  "profile.this-month": "This Month",
+
+  "items.id-card": "ID Card",
+  "items.keys": "Keys",
+  "items.wallet": "Wallet",
+  "items.tap-water": "Tap Water",
+  "items.gas": "Gas",
+  "items.power": "Power",
+  "items.carried": "Carried",
+  "items.not-carried": "Not Carried",
+  "items.value-closed": "Valve Closed",
+  "items.value-open": "Valve Open",
+  "items.power-off": "Power Off",
+  "items.power-on": "Power On",
+
+  "button.save": "Save",
+  "button.set": "Set",
+
+  "form.required": "Required",
+
+  "app.terms-of-use": "Terms of Use",
+  "app.privacy-policy": "Privacy Policy",
+  "app.legal": "Legal Terms",
+  "app.title": "forgot",
+
+  "dialog.delete-record": "Delete Record",
+  "dialog.delete-confirmation": "Are you sure you want to delete this record?",
+  "dialog.yes-delete": "Yes, Delete",
+  "dialog.cancel": "Cancel",
+
+  "loading.loading": "Loading...",
+
+  "notification.title": "Friendly Reminder",
+  "notification.body": "Check water, electricity, and gas.\nAnd don't forget your keys, wallet, and ID.\nYou're good to go!"
+}
